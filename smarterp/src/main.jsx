@@ -4,7 +4,7 @@ import './index.css'
 import App from './App.jsx'
 import{BrowserRouter,Routes,Route} from'react-router-dom'
 import Login from'./Login.jsx'
-import Signup from'./Signup.jsx'
+
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
